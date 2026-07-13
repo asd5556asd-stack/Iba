@@ -9,8 +9,8 @@ const { WOLF } = wolfjs;
 const client = new WOLF();
 
 // --- الإعدادات ---
-const TARGET_USER_ID = 76023604;
-const CHANNEL_ID = 9969;
+const TARGET_USER_ID = 76023268;
+const CHANNEL_ID = 81671599;
 const ALLOWED_PLAYERS = ['cat'];
 
 let globalTimer = 0;
